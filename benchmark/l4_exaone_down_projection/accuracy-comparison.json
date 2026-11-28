@@ -1,0 +1,127 @@
+{
+  "missing_candidate_ids": [],
+  "missing_baseline_ids": [],
+  "regression": {
+    "n": 128,
+    "expected_n": 128,
+    "complete": true,
+    "missing_baseline": [],
+    "missing_candidate": [],
+    "baseline_correct": 100,
+    "candidate_correct": 104,
+    "candidate_minus_baseline_pp": 3.125,
+    "descriptive_paired_bootstrap_95ci_pp": [
+      -1.5625,
+      7.8125
+    ],
+    "baseline_only": [
+      "test-0187",
+      "test-0564",
+      "test-1269"
+    ],
+    "candidate_only": [
+      "test-0020",
+      "test-0110",
+      "test-0324",
+      "test-0527",
+      "test-0706",
+      "test-0961",
+      "test-1031"
+    ],
+    "baseline_truncated": [],
+    "candidate_truncated": [],
+    "baseline_mean_output_tokens": 292.046875,
+    "candidate_mean_output_tokens": 295.859375,
+    "baseline_missing_extracted_answer": [],
+    "candidate_missing_extracted_answer": [],
+    "note": "Exploratory paired interval; not a non-inferiority test or proof of equivalence."
+  },
+  "heldout": {
+    "n": 128,
+    "expected_n": 128,
+    "complete": true,
+    "missing_baseline": [],
+    "missing_candidate": [],
+    "baseline_correct": 97,
+    "candidate_correct": 98,
+    "candidate_minus_baseline_pp": 0.78125,
+    "descriptive_paired_bootstrap_95ci_pp": [
+      -3.125,
+      4.6875
+    ],
+    "baseline_only": [
+      "test-0214",
+      "test-0559",
+      "test-0783"
+    ],
+    "candidate_only": [
+      "test-0064",
+      "test-0340",
+      "test-0610",
+      "test-0938"
+    ],
+    "baseline_truncated": [
+      "test-1129"
+    ],
+    "candidate_truncated": [
+      "test-0214",
+      "test-0783"
+    ],
+    "baseline_mean_output_tokens": 298.9140625,
+    "candidate_mean_output_tokens": 304.25,
+    "baseline_missing_extracted_answer": [],
+    "candidate_missing_extracted_answer": [
+      "test-0214"
+    ],
+    "note": "Exploratory paired interval; not a non-inferiority test or proof of equivalence."
+  },
+  "combined": {
+    "n": 256,
+    "expected_n": 256,
+    "complete": true,
+    "missing_baseline": [],
+    "missing_candidate": [],
+    "baseline_correct": 197,
+    "candidate_correct": 202,
+    "candidate_minus_baseline_pp": 1.953125,
+    "descriptive_paired_bootstrap_95ci_pp": [
+      -1.171875,
+      5.078125
+    ],
+    "baseline_only": [
+      "test-0187",
+      "test-0214",
+      "test-0559",
+      "test-0564",
+      "test-0783",
+      "test-1269"
+    ],
+    "candidate_only": [
+      "test-0020",
+      "test-0064",
+      "test-0110",
+      "test-0324",
+      "test-0340",
+      "test-0527",
+      "test-0610",
+      "test-0706",
+      "test-0938",
+      "test-0961",
+      "test-1031"
+    ],
+    "baseline_truncated": [
+      "test-1129"
+    ],
+    "candidate_truncated": [
+      "test-0214",
+      "test-0783"
+    ],
+    "baseline_mean_output_tokens": 295.48046875,
+    "candidate_mean_output_tokens": 300.0546875,
+    "baseline_missing_extracted_answer": [],
+    "candidate_missing_extracted_answer": [
+      "test-0214"
+    ],
+    "note": "Exploratory paired interval; not a non-inferiority test or proof of equivalence."
+  }
+}

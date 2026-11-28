@@ -1,0 +1,1 @@
+{"same_tokens_as_evaluated_source": true, "prompts_per_arm": 8, "baseline_kernels": 0, "candidate_kernels": 30, "real_cases": 240, "all_numerical_pass": true}

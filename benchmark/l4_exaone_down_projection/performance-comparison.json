@@ -1,0 +1,108 @@
+{
+  "runs": [
+    {
+      "run": "perf-1-baseline",
+      "variant": "baseline",
+      "mean_ms": 23.174070715425533,
+      "median_ms": 23.20966,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-2-candidate",
+      "variant": "candidate",
+      "mean_ms": 21.696347343085105,
+      "median_ms": 21.7350505,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-3-candidate",
+      "variant": "candidate",
+      "mean_ms": 21.684736622340427,
+      "median_ms": 21.715179,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-4-baseline",
+      "variant": "baseline",
+      "mean_ms": 23.182994715425533,
+      "median_ms": 23.207565000000002,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-5-baseline",
+      "variant": "baseline",
+      "mean_ms": 23.155581893617022,
+      "median_ms": 23.2018545,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-6-candidate",
+      "variant": "candidate",
+      "mean_ms": 21.698703941489363,
+      "median_ms": 21.72748,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-7-candidate",
+      "variant": "candidate",
+      "mean_ms": 21.684259978723404,
+      "median_ms": 21.7234685,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-8-baseline",
+      "variant": "baseline",
+      "mean_ms": 23.15649685638298,
+      "median_ms": 23.1999235,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-9-baseline",
+      "variant": "baseline",
+      "mean_ms": 23.14662917819149,
+      "median_ms": 23.194168,
+      "n_steps": 376
+    },
+    {
+      "run": "perf-10-candidate",
+      "variant": "candidate",
+      "mean_ms": 21.680550978723403,
+      "median_ms": 21.718550999999998,
+      "n_steps": 376
+    }
+  ],
+  "pairs": [
+    {
+      "baseline_ms": 23.174070715425533,
+      "candidate_ms": 21.696347343085105,
+      "reduction_pct": 6.376624074754375
+    },
+    {
+      "baseline_ms": 23.182994715425533,
+      "candidate_ms": 21.684736622340427,
+      "reduction_pct": 6.46274612696259
+    },
+    {
+      "baseline_ms": 23.155581893617022,
+      "candidate_ms": 21.698703941489363,
+      "reduction_pct": 6.291692252956321
+    },
+    {
+      "baseline_ms": 23.15649685638298,
+      "candidate_ms": 21.684259978723404,
+      "reduction_pct": 6.357770291380498
+    },
+    {
+      "baseline_ms": 23.14662917819149,
+      "candidate_ms": 21.680550978723403,
+      "reduction_pct": 6.333873447324284
+    }
+  ],
+  "mean_reduction_pct": 6.3645412386756135,
+  "paired_bootstrap_95ci_pct": [
+    6.321780338388342,
+    6.415976423918511
+  ],
+  "internal_speed_gate": true,
+  "note": "Exploratory CI from only five process pairs on one L4 reporting a 40 W power limit (not constant measured draw); not independent devices or an upstream acceptance criterion."
+}

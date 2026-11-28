@@ -1,0 +1,34 @@
+{
+  "base_commit": "8355306d9a120ae15842dbde811a0226c54fe3e0",
+  "model_revision": "3abf2810673c7c0778df64a73c2d52eab32d91c4",
+  "candidate_shape": {
+    "x": [
+      1,
+      4096
+    ],
+    "weight": [
+      2048,
+      4096
+    ]
+  },
+  "files": {
+    "input-256.jsonl": "f374b69c247e81a6e01f6e15c4708c535433a467c0da49fd5f328b4cc6f785f3",
+    "model_ab.py": "0c8d1a0ae160fc5024a4854e07a9bbd70516e6cd988b2960e47bcc8aae1add24",
+    "gsm8k-heldout.jsonl": "e9af9884176c8dac022bfdb9d47bce6779329b6fefaa6a146e6856a671fcda7c",
+    "candidate.patch": "4b6c3ac57ea0d55050991db1533003a5499a1d89781ea043c573c87ca1db40ad",
+    "run_quality_pair.sh": "d0c3209566b9b6621008d8957ee29478e302d4bf5adfa2de2993772e88e4fe0a",
+    "compare_perf.py": "cd60bf6d2f21843035d7a3765baa600541fac8b4b7de56f91f5d4d065ea570ee",
+    "run_perf.sh": "817f301b69b77fdd028a9924893f32bd65b356a08019e2c94f3a203fa722331f",
+    "gsm8k-combined.jsonl": "c5534a258f2474dcd0043df9d708cef4960ddb7d11112f03d04d25906a6d8ded",
+    "numerical_audit.py": "509d63cfb53e8df92de9f6fa04982127594c337ab84cd466c7aba398104fa015",
+    "compare_eval.py": "e4308926ff78e9cebfa2fe4f8815345c8d1fddf15a6c708f201024de86e34f9f",
+    "run_eval.sh": "9b57db7fe08aa76655b1e7c5b6e418faa2de40d4eb4d69aac1944f097cf58563",
+    "gsm8k-regression.jsonl": "a5a3a04838db39397dbaf128479fc19468894b651122e27c653dfefcd9fb2453",
+    "run_initial_pair.sh": "5161dc9bc3bb3f89f65d44d5d795d40b0763789f9ffe3a3f1e703e5c235fac7b",
+    "run_postguard.sh": "5e1e7a96652834100af38577f357ecd276d136c9fa6ae411fe2b4f5d49074e9b",
+    "summarize_telemetry.py": "d705cddc1778623c8c2257b0eb97999698b62238461647e61fbe53722eac1fb4"
+  },
+  "quality_evaluated_manifest": "evaluated-input-script-manifest.json",
+  "quality_evaluated_patch": "evaluated-candidate.patch",
+  "post_quality_change": "L4 gradient exclusions and regression test only; inference arithmetic unchanged; validation in run_postguard.sh"
+}

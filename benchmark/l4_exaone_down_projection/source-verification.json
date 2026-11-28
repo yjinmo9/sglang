@@ -1,0 +1,12 @@
+{
+  "checked_utc": "2026-11-28T08:50:51.010886+00:00",
+  "remote_local_hashes_match": true,
+  "files": {
+    "python/sglang/kernels/ops/gemm/hopper_bf16_gemv.py": "64943bfa77c0b7deaeacef1775ddcf0848c1a9aa03d9edde1be8d7a55698939a",
+    "python/sglang/srt/layers/quantization/unquant.py": "b2a5f27f2b86ed23a10c4b72ef63999512fcd3b5a4d9fa5a488f6946831b97ea",
+    "test/registered/kernels/ops/gemm/test_l4_bf16_gemv.py": "c1fb34b61f4abd10a780bf9962f7516c89ecc4d114e88d62e5d74586eb3639b3",
+    "model_ab.py": "0c8d1a0ae160fc5024a4854e07a9bbd70516e6cd988b2960e47bcc8aae1add24",
+    "run_eval.sh": "9b57db7fe08aa76655b1e7c5b6e418faa2de40d4eb4d69aac1944f097cf58563"
+  },
+  "quality_evaluated_sources": "evaluated-source-verification.json"
+}

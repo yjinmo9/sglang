@@ -1,0 +1,391 @@
+{
+  "note": "UTC timestamp samples inside measured model windows, including prefills; reported power limit is not actual power draw.",
+  "runs": [
+    {
+      "run": "perf-1-baseline",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 47.49,
+          "max": 48.48,
+          "mean": 47.99777777777778
+        },
+        "temperature_c": {
+          "min": 56.0,
+          "max": 58.0,
+          "mean": 57.0
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 240.0,
+          "mean": 213.33333333333334
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 98.0,
+          "mean": 97.0
+        }
+      }
+    },
+    {
+      "run": "perf-10-candidate",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 47.32,
+          "max": 48.58,
+          "mean": 47.87444444444444
+        },
+        "temperature_c": {
+          "min": 58.0,
+          "max": 59.0,
+          "mean": 58.22222222222222
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 210.0,
+          "mean": 210.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 97.0,
+          "mean": 96.88888888888889
+        }
+      }
+    },
+    {
+      "run": "perf-2-candidate",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 46.9,
+          "max": 47.37,
+          "mean": 47.10333333333333
+        },
+        "temperature_c": {
+          "min": 57.0,
+          "max": 58.0,
+          "mean": 57.333333333333336
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 210.0,
+          "mean": 210.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 98.0,
+          "mean": 96.55555555555556
+        }
+      }
+    },
+    {
+      "run": "perf-3-candidate",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 46.81,
+          "max": 47.83,
+          "mean": 47.45333333333333
+        },
+        "temperature_c": {
+          "min": 57.0,
+          "max": 58.0,
+          "mean": 57.333333333333336
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 255.0,
+          "mean": 215.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 97.0,
+          "mean": 96.88888888888889
+        }
+      }
+    },
+    {
+      "run": "perf-4-baseline",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 47.9,
+          "max": 49.0,
+          "mean": 48.269999999999996
+        },
+        "temperature_c": {
+          "min": 57.0,
+          "max": 58.0,
+          "mean": 57.55555555555556
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 210.0,
+          "mean": 210.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 98.0,
+          "mean": 96.66666666666667
+        }
+      }
+    },
+    {
+      "run": "perf-5-baseline",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 47.85,
+          "max": 49.05,
+          "mean": 48.42111111111111
+        },
+        "temperature_c": {
+          "min": 57.0,
+          "max": 58.0,
+          "mean": 57.666666666666664
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 210.0,
+          "mean": 210.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 97.0,
+          "mean": 96.77777777777777
+        }
+      }
+    },
+    {
+      "run": "perf-6-candidate",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 47.02,
+          "max": 47.53,
+          "mean": 47.21111111111111
+        },
+        "temperature_c": {
+          "min": 57.0,
+          "max": 58.0,
+          "mean": 57.77777777777778
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 210.0,
+          "mean": 210.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 97.0,
+          "mean": 96.44444444444444
+        }
+      }
+    },
+    {
+      "run": "perf-7-candidate",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 47.08,
+          "max": 47.54,
+          "mean": 47.23222222222222
+        },
+        "temperature_c": {
+          "min": 57.0,
+          "max": 58.0,
+          "mean": 57.77777777777778
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 225.0,
+          "mean": 211.66666666666666
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 98.0,
+          "mean": 96.88888888888889
+        }
+      }
+    },
+    {
+      "run": "perf-8-baseline",
+      "samples": 9,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 48.0,
+          "max": 48.99,
+          "mean": 48.49333333333333
+        },
+        "temperature_c": {
+          "min": 58.0,
+          "max": 59.0,
+          "mean": 58.111111111111114
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 210.0,
+          "mean": 210.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 96.0,
+          "max": 98.0,
+          "mean": 96.77777777777777
+        }
+      }
+    },
+    {
+      "run": "perf-9-baseline",
+      "samples": 10,
+      "metrics": {
+        "power_limit_w": {
+          "min": 40.0,
+          "max": 40.0,
+          "mean": 40.0
+        },
+        "power_draw_w": {
+          "min": 47.94,
+          "max": 49.12,
+          "mean": 48.303
+        },
+        "temperature_c": {
+          "min": 58.0,
+          "max": 59.0,
+          "mean": 58.3
+        },
+        "sm_clock_mhz": {
+          "min": 210.0,
+          "max": 210.0,
+          "mean": 210.0
+        },
+        "memory_clock_mhz": {
+          "min": 6251.0,
+          "max": 6251.0,
+          "mean": 6251.0
+        },
+        "utilization_pct": {
+          "min": 95.0,
+          "max": 97.0,
+          "mean": 96.7
+        }
+      }
+    }
+  ],
+  "overall_range": {
+    "power_limit_w": [
+      40.0,
+      40.0
+    ],
+    "power_draw_w": [
+      46.81,
+      49.12
+    ],
+    "temperature_c": [
+      56.0,
+      59.0
+    ],
+    "sm_clock_mhz": [
+      210.0,
+      255.0
+    ],
+    "memory_clock_mhz": [
+      6251.0,
+      6251.0
+    ],
+    "utilization_pct": [
+      95.0,
+      98.0
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "cases": 240,
+  "elements": 491520,
+  "bitwise_equal_elements": 491418,
+  "bitwise_different_elements": 102,
+  "bitwise_equal_fraction": 0.99979248046875,
+  "all_finite": true,
+  "all_numerical_gate_pass": true,
+  "baseline_max_abs_error": 0.030879627209742466,
+  "candidate_max_abs_error": 0.030879627209742466,
+  "candidate_larger_max_error_cases": 0,
+  "candidate_larger_rms_error_cases": 30,
+  "max_per_case_max_error_ratio": 1.0,
+  "note": "Same captured inputs and weights; FP64 reference. These local projection comparisons do not establish downstream generation equivalence."
+}

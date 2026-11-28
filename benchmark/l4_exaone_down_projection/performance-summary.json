@@ -1,0 +1,38 @@
+{
+  "baseline_ms": 23.16315467180851,
+  "candidate_ms": 21.68891977287234,
+  "paired_reduction_pct": 6.3645412386756135,
+  "paired_95ci_pct": [
+    6.321780338388342,
+    6.415976423918511
+  ],
+  "real_30_projections_baseline_ms": 3.9260003566741943,
+  "real_30_projections_candidate_ms": 2.4717811942100525,
+  "real_30_projections_reduction_pct": 37.040729249857854,
+  "telemetry_ranges": {
+    "power_limit_w": [
+      40.0,
+      40.0
+    ],
+    "power_draw_w": [
+      46.81,
+      49.12
+    ],
+    "temperature_c": [
+      56.0,
+      59.0
+    ],
+    "sm_clock_mhz": [
+      210.0,
+      255.0
+    ],
+    "memory_clock_mhz": [
+      6251.0,
+      6251.0
+    ],
+    "utilization_pct": [
+      95.0,
+      98.0
+    ]
+  }
+}
